@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Calendar Tiles for Android accesses, uses, and stores your data.">
+  <title>Calendar Tiles Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f7faf9;
+      --text: #192824;
+      --muted: #435b53;
+      --link: #175f4b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #10211c;
+        --text: #e8f4ee;
+        --muted: #acc9bd;
+        --link: #8edfc1;
+      }
+    }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.65 system-ui, sans-serif;
+    }
+    main {
+      max-width: 68ch;
+      margin-inline: auto;
+      padding: clamp(2rem, 7vw, 4rem) 1.25rem;
+    }
+    h1 { font-size: clamp(1.9rem, 5vw, 2.7rem); line-height: 1.15; margin: 0; }
+    h2 { font-size: 1.2rem; line-height: 1.35; margin: 2rem 0 0.5rem; }
+    p { margin: 0.7rem 0; }
+    .updated { color: var(--muted); }
+    a { color: var(--link); text-underline-offset: 0.15em; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Calendar Tiles Privacy Policy</h1>
+    <p class="updated">Last updated <time datetime="2026-12-21">December 21, 2026</time></p>
+    <p>This policy applies to Calendar Tiles for Android. The app uses calendar information to show your schedule in home-screen widgets and in-app previews. Calendar access is read-only and requires your permission. Calendar Tiles has no separate user account or developer-operated calendar server.</p>
+
+    <h2>Calendar information</h2>
+    <p><strong>Phone calendars.</strong> When you grant Android Calendar permission, Calendar Tiles reads eligible Google and Outlook calendars synced to the current Android profile, including shared calendars available to that profile. To identify calendars and display your schedule, the app reads calendar names, IDs, colors, and access levels, account names and available shared-calendar owner addresses, and event titles, IDs, dates, times, status, and colors. This information is read from Android on your device. Calendar Tiles does not send phone calendar data to a server.</p>
+    <p><strong>Direct Google Calendar connection.</strong> If you authorize this option, Calendar Tiles uses Google Play services to request read-only access. It connects directly to the Google Calendar API over HTTPS, using a Google access token and requesting the calendar IDs and date ranges needed to refresh your schedule. It reads calendar names, IDs, colors, access levels, and visibility, along with event titles, IDs, dates, times, status, colors, and Google Calendar links when available. It keeps your connected account email and a local copy of calendar and event information so your widgets can display and refresh your schedule. Google handles the authorization and the API requests under its own privacy policy.</p>
+    <p>Calendar Tiles uses calendar information to identify calendar sources, apply your widget settings, display events, and open the original event in a calendar app or browser when you choose. It does not sell calendar information or use it for advertising or analytics. Calendar Tiles’ use of information received from Google APIs complies with the Limited Use requirements. <a href="https://developers.google.com/terms/api-services-user-data-policy#limited-use">Google API Services User Data Policy</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
+
+    <h2>Purchases and support</h2>
+    <p><strong>Pro purchases.</strong> Google Play processes payments. Calendar Tiles receives purchase information from Google Play, including the product, purchase status, and purchase token, to verify, acknowledge, and restore Pro access. It stores a signed receipt on the device and does not receive your payment card details.</p>
+    <p><strong>Feedback.</strong> Send feedback opens a draft in your email app. If you send it, we receive your email address and whatever you include in the message. We use the message to respond and handle the issue, and keep it for as long as needed for those purposes and any applicable recordkeeping obligations.</p>
+    <p><strong>This website.</strong> GitHub Pages hosts this policy. GitHub logs visitor IP addresses for security. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a></p>
+
+    <h2>Storage and your choices</h2>
+    <p>Calendar Tiles stores widget settings, any direct Google Calendar cache, and the Pro receipt in Android’s private app storage. The direct calendar cache is refreshed when the app syncs and removed for that account when you disconnect it.</p>
+    <ul>
+      <li><strong>Phone calendar access.</strong> To stop new reads, turn off Calendar permission for Calendar Tiles in Android Settings.</li>
+      <li><strong>Direct Google access.</strong> In Calendar Tiles, open <strong>Calendars</strong> and choose <strong>Disconnect</strong> for the account to remove its local cache. You can also revoke access in your <a href="https://myaccount.google.com/connections">Google Account connections</a>.</li>
+      <li><strong>Local app data.</strong> Clear Calendar Tiles’ storage in Android Settings or uninstall the app to remove data stored by Calendar Tiles. This does not delete your original Google or Outlook calendar entries or cancel a purchase.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>For privacy questions or requests, email the Calendar Tiles developer at <a href="mailto:bzzup.dev@gmail.com">bzzup.dev@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
